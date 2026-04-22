@@ -92,11 +92,11 @@ Expected result: order is accepted and usually appears as NEW until market reach
 
 Order form (STOP_LIMIT example):
 
-![Web UI order form](image%20copy.png)
+![Web UI order form](image1.png)
 
 Successful order response:
 
-![Web UI order success](image%.png)
+![Web UI order success](image2.png)
 
 ### Interactive Mode (Guided Menus & Prompts)
 
